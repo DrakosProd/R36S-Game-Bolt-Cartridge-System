@@ -1,6 +1,10 @@
 # GAME BOLT – Cartridge System
 
 <p align="center">
+  <img src="assets/splash.gif" width="400" alt="Animazione GAME BOLT Cartridge System">
+</p>
+
+<p align="center">
   <img src="images/1.jpg" height="400" alt="Console R36S con il case GAME BOLT e la schermata di avvio">
   <img src="images/boot.gif" height="300" alt="Animazione di avvio: la cartuccia viene inserita e compare il logo GAME BOLT">
 </p>
@@ -103,6 +107,9 @@ Io ho usato un **TP-Link T3U**, collegato alla console tramite un adattatore **U
 
 - [Amazon](https://www.amazon.it/dp/B09SGJRKBW)
 
+> [!TIP]
+> Se vuoi usare un **adattatore diverso dal mio**, prima di acquistarlo fai una ricerca per verificare che sia compatibile con la R36S e con dArkOSRE. Ad esempio cerca il nome del modello insieme a "R36S" o "ArkOS", e controlla il **chipset** dell'adattatore: la compatibilità dipende soprattutto da quello.
+
 ---
 
 ### Cavo flat USB-C
@@ -179,3 +186,4 @@ Servono tag **NTAG213** adesivi da **25 mm**, che andranno incollati sulle cartu
 *(in arrivo)*
 
 [↑ Torna all'indice](#indice-del-tutorial)
+
