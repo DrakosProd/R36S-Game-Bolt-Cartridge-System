@@ -1,8 +1,11 @@
 # GAME BOLT – Cartridge System
 
 <p align="center">
-  <img src="assets/splash.gif" height="360" alt="Animazione GAME BOLT Cartridge System">
-  <img src="images/1.jpg" height="360" alt="Console R36S con il case GAME BOLT e la schermata di avvio">
+  <img src="assets/splash.gif" width="520" alt="Animazione GAME BOLT Cartridge System">
+</p>
+
+<p align="center">
+  <img src="images/1.jpg" height="400" alt="Console R36S con il case GAME BOLT e la schermata di avvio">
 </p>
 
 <p align="center">
