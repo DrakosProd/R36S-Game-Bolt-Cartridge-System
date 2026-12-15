@@ -1,11 +1,11 @@
 # GAME BOLT – Cartridge System
 
 <p align="center">
-  <img src="assets/splash.gif" width="400" alt="Animazione GAME BOLT Cartridge System">
+  <img src="assets/splash.gif" height="360" alt="Animazione GAME BOLT Cartridge System">
+  <img src="images/1.jpg" height="360" alt="Console R36S con il case GAME BOLT e la schermata di avvio">
 </p>
 
 <p align="center">
-  <img src="images/1.jpg" height="400" alt="Console R36S con il case GAME BOLT e la schermata di avvio">
   <img src="images/boot.gif" height="300" alt="Animazione di avvio: la cartuccia viene inserita e compare il logo GAME BOLT">
 </p>
 
@@ -116,6 +116,9 @@ Io ho usato un **TP-Link T3U**, collegato alla console tramite un adattatore **U
 
 Cavo ultra flat USB-C maschio–maschio con connettori a 90°. Si può usare un qualsiasi cavo USB-C maschio–maschio, ma per una soluzione più pulita possibile ho trovato che questo cavo sia il **miglior compromesso**. Il mio è da **20 cm**, ma potrebbe andare bene anche da 15 cm.
 
+> [!IMPORTANT]
+> Il cavo deve trasportare **anche i dati**, non solo la ricarica. Con un cavo "solo ricarica" il lettore si accende ma la console non lo riconosce.
+
 <p align="center">
   <img src="images/4.jpg" width="480" alt="Cavo ultra flat USB-C con connettori a 90 gradi">
 </p>
@@ -183,4 +186,3 @@ Servono tag **NTAG213** adesivi da **25 mm**, che andranno incollati sulle cartu
 *(in arrivo)*
 
 [↑ Torna all'indice](#indice-del-tutorial)
-
