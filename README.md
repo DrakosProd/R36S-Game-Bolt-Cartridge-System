@@ -82,7 +82,7 @@ Clicca su una voce per saltare direttamente al passo che ti interessa.
 
 ### Lettore NFC
 
-Ho utilizzato questo lettore USB PN532vperché **non necessita di un convertitore USB-seriale** ed è supportato nativamente dal sistema operativo dArkOSRE che andremo a installare.
+Ho utilizzato questo lettore USB PN532 perché **non necessita di un convertitore USB-seriale** ed è supportato nativamente dal sistema operativo dArkOSRE che andremo a installare.
 
 <p align="center">
   <img src="images/2.jpg" width="560" alt="Lettore NFC PN532 con connettore USB-C montato nel case stampato in 3D">
