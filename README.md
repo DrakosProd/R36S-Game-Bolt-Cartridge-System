@@ -1,6 +1,181 @@
-# Game-Bolt-Cartridge-System
-DIY Cartridge system for R36S consoles
+# GAME BOLT – Cartridge System
 
 <p align="center">
-  <img src="assets/splash.gif" width="400" alt="Boot animation">
+  <img src="images/1.jpg" height="400" alt="Console R36S con il case GAME BOLT e la schermata di avvio">
+  <img src="images/boot.gif" height="300" alt="Animazione di avvio: la cartuccia viene inserita e compare il logo GAME BOLT">
 </p>
+
+Con questo progetto potrai convertire la tua console **R36S** (e cloni vari) in un **sistema a cartuccia**, dando quel feeling retrò tanto amato dai collezionisti e dai videogiocatori.
+
+Il risultato finale è una console che **lancia il gioco quando inserisci la cartuccia e lo chiude quando la rimuovi**.
+
+<p align="center">
+  <img src="images/7.jpg" width="480" alt="Cartuccia GAME BOLT inserita nel case stampato in 3D">
+</p>
+
+## Come funziona
+
+Un lettore USB **PN532** collegato alla porta OTG della console comunica con **Zaparoo Core**. Ogni cartuccia contiene un **tag NFC**, programmato con la companion app di Zaparoo installata su uno smartphone.
+
+> Nella documentazione ufficiale di Zaparoo sono descritti anche altri metodi per programmare i tag, ma in questo tutorial non vengono trattati.
+
+## Progetti su cui si basa
+
+Questo progetto si appoggia a due progetti fantastici, che ringrazio:
+
+- **dArkOSRE** – il sistema operativo della console: <https://github.com/southoz/dArkOSRE-R36>
+- **Zaparoo** – il sistema che lega i tag NFC ai giochi: <https://zaparoo.org/> · <https://github.com/ZaparooProject/zaparoo-core>
+
+Ho scelto dArkOSRE perché secondo me è la migliore versione di Linux per questo economico e stupendo dispositivo, e perché supporta nativamente molti adattatori Wi-Fi USB. La connessione alla rete è un passaggio indispensabile: permette di scaricare e installare Zaparoo Core direttamente dal terminale della console.
+
+## Avvertenze importanti
+
+> [!WARNING]
+> In commercio esistono **numerosi cloni** della R36S (la mia, per esempio, è un clone). Per questo è fondamentale **seguire scrupolosamente il tutorial di installazione di dArkOSRE** sul proprio dispositivo.
+>
+> È **tassativo fare un backup, almeno della partizione BOOT**, che contiene i file `.dtb` originali adatti al tuo display.
+>
+> Non mi assumo alcuna responsabilità per eventuali danni, blocchi (brick) o malfunzionamenti della console dovuti a un'errata installazione del sistema operativo o all'uso di questo tutorial.
+
+> [!NOTE]
+> Questo progetto non include ROM, BIOS né immagini del sistema operativo. Procurati i giochi nel rispetto delle leggi sul diritto d'autore del tuo Paese.
+
+## Indice del tutorial
+
+Clicca su una voce per saltare direttamente al passo che ti interessa.
+
+1. [Materiale necessario](#1-materiale-necessario)
+   - [Lettore NFC](#lettore-nfc)
+   - [Adattatore Wi-Fi USB](#adattatore-wi-fi-usb)
+   - [Cavo flat USB-C](#cavo-flat-usb-c)
+   - [Tronchesi](#tronchesi)
+   - [Stampe 3D](#stampe-3d)
+   - [Tag NFC adesivi](#tag-nfc-adesivi)
+2. [Installazione di dArkOSRE e connessione Wi-Fi](#2-installazione-di-darkosre-e-connessione-wi-fi)
+3. [Installazione di Zaparoo Core](#3-installazione-di-zaparoo-core)
+4. [Stampa 3D e assemblaggio](#4-stampa-3d-e-assemblaggio)
+5. [Tag NFC e cartucce](#5-tag-nfc-e-cartucce)
+
+---
+
+## 1. Materiale necessario
+
+<p align="center">
+  <img src="images/0.jpg" width="520" alt="Tutto il materiale del progetto: console, lettore NFC, cavo flat, adattatori, tag NFC e parti stampate in 3D">
+</p>
+
+### Elenco
+
+- Console **R36S o clone** (con dArkOSRE installato)
+- **Lettore USB PN532**
+- **Adattatore Wi-Fi USB** compatibile
+- **Adattatore OTG USB-C**
+- **Cavo flat** USB-C maschio – USB-C maschio
+- **Stampe 3D**
+- **Tag NFC adesivi**
+- **Nastro biadesivo**
+- **Tronchesi**
+- **Smartphone** Android o iOS (per la companion app di Zaparoo)
+- **Computer** per collegarsi via SSH alla console
+
+---
+
+### Lettore NFC
+
+Ho utilizzato questo lettore USB perché **non necessita di un convertitore USB-seriale** ed è supportato nativamente dal sistema operativo dArkOSRE che andremo a installare.
+
+<p align="center">
+  <img src="images/2.jpg" width="560" alt="Lettore NFC PN532 con connettore USB-C montato nel case stampato in 3D">
+</p>
+
+- [Amazon](https://www.amazon.it/dp/B0FKH38Z6H)
+- [AliExpress](https://it.aliexpress.com/item/1005009620997397.html)
+
+---
+
+### Adattatore Wi-Fi USB
+
+Io ho usato un **TP-Link T3U**, collegato alla console tramite un adattatore **USB-C → USB OTG**.
+
+<p align="center">
+  <img src="images/3.jpg" width="480" alt="Adattatore Wi-Fi USB collegato alla console tramite adattatore OTG">
+</p>
+
+- [Amazon](https://www.amazon.it/dp/B09SGJRKBW)
+
+---
+
+### Cavo flat USB-C
+
+Cavo ultra flat USB-C maschio–maschio con connettori a 90°. Si può usare un qualsiasi cavo USB-C maschio–maschio, ma per una soluzione più pulita possibile ho trovato che questo cavo sia il **miglior compromesso**. Il mio è da **20 cm**, ma potrebbe andare bene anche da 15 cm.
+
+> [!IMPORTANT]
+> Il cavo deve trasportare **anche i dati**, non solo la ricarica. Con un cavo "solo ricarica" il lettore si accende ma la console non lo riconosce.
+
+<p align="center">
+  <img src="images/4.jpg" width="480" alt="Cavo ultra flat USB-C con connettori a 90 gradi">
+</p>
+
+- [Amazon](https://www.amazon.it/dp/B0H11F9812)
+
+---
+
+### Tronchesi
+
+Servono per **tagliare il coperchio originale del vano batteria**, in modo da far passare il cavo USB.
+
+<p align="center">
+  <img src="images/5.jpg" width="520" alt="Coperchio del vano batteria con la tacca tagliata per far passare il cavo">
+</p>
+
+---
+
+### Stampe 3D
+
+Link MakerWorld al progetto 3D: **[DA INSERIRE]**
+
+---
+
+### Tag NFC adesivi
+
+Servono tag **NTAG213** adesivi da **25 mm**, che andranno incollati sulle cartucce.
+
+<p align="center">
+  <img src="images/6.jpg" width="400" alt="Rotolo di tag NFC adesivi">
+</p>
+
+- [Amazon](https://www.amazon.it/dp/B0GRGSL7BG)
+
+---
+
+[↑ Torna all'indice](#indice-del-tutorial)
+
+## 2. Installazione di dArkOSRE e connessione Wi-Fi
+
+*(in arrivo)*
+
+[↑ Torna all'indice](#indice-del-tutorial)
+
+---
+
+## 3. Installazione di Zaparoo Core
+
+*(in arrivo)*
+
+[↑ Torna all'indice](#indice-del-tutorial)
+
+---
+
+## 4. Stampa 3D e assemblaggio
+
+*(in arrivo)*
+
+[↑ Torna all'indice](#indice-del-tutorial)
+
+---
+
+## 5. Tag NFC e cartucce
+
+*(in arrivo)*
+
+[↑ Torna all'indice](#indice-del-tutorial)
