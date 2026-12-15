@@ -142,8 +142,14 @@ Servono per **tagliare il coperchio originale del vano batteria**, in modo da fa
 
 ### Stampe 3D
 
-Link MakerWorld al progetto 3D: **[DA INSERIRE]**
+Qui puoi scaricare il progetto per la stampa 3d.
+Sono 3 parti:
 
+- Coperchio
+- Vano cartuccia
+- Cartuccia
+
+- [Maker World](https://www.amazon.it/dp/B09SGJRKBW)
 ---
 
 ### Tag NFC adesivi
