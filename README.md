@@ -5,10 +5,6 @@
 </p>
 
 <p align="center">
-  <img src="images/1.jpg" height="400" alt="Console R36S con il case GAME BOLT e la schermata di avvio">
-</p>
-
-<p align="center">
   <img src="images/boot.gif" height="300" alt="Animazione di avvio: la cartuccia viene inserita e compare il logo GAME BOLT">
 </p>
 
@@ -17,7 +13,7 @@ Con questo progetto potrai convertire la tua console **R36S** (e cloni vari) in 
 Il risultato finale è una console che **lancia il gioco quando inserisci la cartuccia e lo chiude quando la rimuovi**.
 
 <p align="center">
-  <img src="images/7.jpg" width="480" alt="Cartuccia GAME BOLT inserita nel case stampato in 3D">
+  <img src="images/risultato.png" height="350" alt="A sinistra la console R36S con il case GAME BOLT e la schermata di avvio, a destra la cartuccia inserita nel case stampato in 3D">
 </p>
 
 ## Come funziona
@@ -142,12 +138,7 @@ Servono per **tagliare il coperchio originale del vano batteria**, in modo da fa
 
 ### Stampe 3D
 
-Qui puoi scaricare il progetto per la stampa 3d.
-Sono 3 parti: - [Maker World](https://www.amazon.it/dp/B09SGJRKBW)
-
-- Coperchio
-- Vano cartuccia
-- Cartuccia
+Link MakerWorld al progetto 3D: **[DA INSERIRE]**
 
 ---
 
