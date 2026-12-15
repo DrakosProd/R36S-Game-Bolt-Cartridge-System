@@ -13,7 +13,7 @@ Con questo progetto potrai convertire la tua console **R36S** (e cloni vari) in 
 Il risultato finale è una console che **lancia il gioco quando inserisci la cartuccia e lo chiude quando la rimuovi**.
 
 <p align="center">
-  <img src="images/risultato.png" height="350" alt="A sinistra la console R36S con il case GAME BOLT e la schermata di avvio, a destra la cartuccia inserita nel case stampato in 3D">
+  <img src="images/cover.png" height="350" alt="A sinistra la console R36S con il case GAME BOLT e la schermata di avvio, a destra la cartuccia inserita nel case stampato in 3D">
 </p>
 
 ## Come funziona
