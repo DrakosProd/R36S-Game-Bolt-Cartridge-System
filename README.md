@@ -240,7 +240,7 @@ Ora dobbiamo associare la console all'app Zaparoo installata sullo smartphone.
    ./zaparoo
    ```
 
-3. Il programma nel terminale chiederà di attivare la sicurezza: accetta e digita il PIN che compare nell'app sullo smartphone.
+3. Il programma nel terminale chiederà di attivare la sicurezza: accetta e digita il PIN che compare nel terminale linux nell'app sullo smartphone.
 
 Se tutto va a buon fine, i due dispositivi saranno connessi. Nelle volte successive l'app si collegherà automaticamente, senza dover ripetere la procedura.
 
