@@ -209,7 +209,7 @@ Comparirà una schermata che conferma l'attivazione dei servizi e mostra l'indir
 
 ### Connessione via SSH
 
-- **Windows:** possiamo usare [PuTTY](https://www.putty.org/), inserendo l'indirizzo IP della console, con utente `ark`.
+- **Windows:** possiamo usare [PuTTY]([https://www.putty.org/](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html), inserendo l'indirizzo IP della console, con utente `ark`.
 - **Linux:** colleghiamoci da terminale con il comando seguente, sostituendo `IP-DELLA-CONSOLE` con l'indirizzo mostrato sulla console.
 
 ```bash
