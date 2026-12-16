@@ -20,8 +20,6 @@ Il risultato finale è una console che **lancia il gioco quando inserisci la car
 
 Un lettore USB **PN532** collegato alla porta OTG della console comunica con **Zaparoo Core**. Ogni cartuccia contiene un **tag NFC**, programmato con la companion app di Zaparoo installata su uno smartphone.
 
-> Nella documentazione ufficiale di Zaparoo sono descritti anche altri metodi per programmare i tag, ma in questo tutorial non vengono trattati.
-
 ## Progetti su cui si basa
 
 Questo progetto si appoggia a due progetti fantastici, che ringrazio:
