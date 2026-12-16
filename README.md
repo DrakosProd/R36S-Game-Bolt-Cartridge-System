@@ -80,6 +80,13 @@ Clicca su una voce per saltare direttamente al passo che ti interessa.
 - **Computer** per collegarsi via SSH alla console
 
 ---
+### Console
+
+Esistono in commercio numerosi cloni della console R36s, non è un grosso problema a patto che si esegua un backup prima di procedere con l'installazione di dArkOSRE e che si segua scrupolosamente il tutorial del progetto originale linkato nella sezione seguente.
+
+<p align="center">
+  <img src="images/12.jpg" width="560" alt="Console R36s o eventuale clone supportato da dArkOSRE">
+</p>
 
 ### Lettore NFC
 
