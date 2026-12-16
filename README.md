@@ -253,7 +253,7 @@ Se hai già copiato alcuni giochi nelle rispettive cartelle, puoi fare subito un
 Ora siamo pronti a programmare i tag NFC (vedi [Tag NFC e cartucce](#5-tag-nfc-e-cartucce)).
 
 > [!IMPORTANT]
-> Ogni volta che aggiungi giochi, programmi un tag o modifichi le ROM, dovrai scollegare il lettore NFC, ricollegare la console alla rete tramite l'adattatore Wi-Fi ed eseguire una nuova scansione.
+> Ogni volta che aggiungi giochi o vuoi programmare un nuovo tag, dovrai scollegare il lettore NFC, ricollegare la console alla rete tramite l'adattatore Wi-Fi ed eseguire una nuova scansione con l'app Zaparoo.
 
 ### Chiusura automatica del gioco
 
