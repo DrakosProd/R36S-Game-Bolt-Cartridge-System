@@ -232,17 +232,66 @@ Se tutto funziona, comparirà un messaggio di conferma dell'avvenuta installazio
 
 Ora dobbiamo associare la console all'app Zaparoo installata sullo smartphone.
 
-1. Con lo smartphone collegato **alla stessa rete della console**, apri l'app Zaparoo, scegli **New Device** e inserisci l'indirizzo IP della console.
-2. Contemporaneamente, nella shell SSH digita:
+#### Sulla console (shell SSH)
 
-   ```bash
-   cd .config/zaparoo
-   ./zaparoo
-   ```
+Avvia l'interfaccia di Zaparoo:
 
-3. Il programma nel terminale chiederà di attivare la sicurezza: accetta e digita il PIN che compare nel terminale linux nell'app sullo smartphone.
+```bash
+cd .config/zaparoo
+./zaparoo
+```
+
+**1.** Vai su **Settings**.
+
+<p align="center">
+  <img src="images/9.png" width="640" alt="Menu principale di Zaparoo nel terminale con la voce Settings selezionata">
+</p>
+
+**2.** Scegli **Clients**.
+
+<p align="center">
+  <img src="images/10.png" width="360" alt="Menu delle impostazioni con la voce Clients selezionata">
+</p>
+
+**3.** Seleziona **Pair**, poi **Admin**.
+
+<p align="center">
+  <img src="images/11.png" width="640" alt="Pulsante Pair per associare un nuovo client">
+</p>
+
+**4.** Comparirà il PIN da inserire nell'app sullo smartphone. Il PIN scade dopo pochi minuti.
+
+<p align="center">
+  <img src="images/13.png" width="480" alt="Finestra Pair Client con il PIN di associazione">
+</p>
+
+#### Sullo smartphone
+
+Con lo smartphone collegato **alla stessa rete della console**, apri l'app Zaparoo.
+
+**5.** Tocca **Connect**.
+
+<p align="center">
+  <img src="images/14.jpg" width="360" alt="App Zaparoo non connessa, con il pulsante Connect">
+</p>
+
+**6.** Seleziona la tua console, che dovrebbe essere rilevata automaticamente.
+
+<p align="center">
+  <img src="images/15.jpg" width="360" alt="Elenco dei nuovi dispositivi con la console darkosre-r36">
+</p>
+
+**7.** Tocca il **simbolo della chiave** e inserisci il PIN mostrato sulla console.
+
+<p align="center">
+  <img src="images/16.jpg" width="360" alt="Simbolo della chiave accanto alla console, indicato da una freccia rossa">
+</p>
 
 Se tutto va a buon fine, i due dispositivi saranno connessi. Nelle volte successive l'app si collegherà automaticamente, senza dover ripetere la procedura.
+
+<p align="center">
+  <img src="images/17.jpg" width="360" alt="App Zaparoo connessa alla console darkosre-r36">
+</p>
 
 ### Scansione dei giochi
 
