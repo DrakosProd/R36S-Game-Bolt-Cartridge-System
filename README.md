@@ -168,7 +168,30 @@ Servono tag **NTAG213** adesivi da **25 mm**, che andranno incollati sulle cartu
 
 ## 2. Installazione di dArkOSRE e connessione Wi-Fi
 
-*(in arrivo)*
+### Installazione di dArkOSRE
+
+1. Scarica l'ultima release di dArkOSRE: <https://github.com/southoz/dArkOSRE-R36/releases>
+2. Installala seguendo **scrupolosamente** la guida ufficiale: <https://github.com/southoz/dArkOSRE-R36/wiki/Firmware-Installation>
+
+> [!NOTE]
+> Potrebbe essere necessario aprire la console per identificare il modello del clone che possiedi.
+
+### Connessione Wi-Fi
+
+Una volta installato il nuovo sistema operativo, possiamo configurare il Wi-Fi.
+
+1. **A console spenta**, collega l'adattatore Wi-Fi USB alla porta OTG della console tramite l'adattatore USB-C.
+
+<p align="center">
+  <img src="images/3.jpg" width="480" alt="Adattatore Wi-Fi USB collegato alla porta OTG della console">
+</p>
+
+2. Accendi la console.
+3. Premi **START → OPTIONS → WIFI → CONNECT TO NEW WIFI NETWORK**. Se compaiono le reti rilevate, l'adattatore è supportato dal sistema operativo.
+4. Seleziona la tua rete e inserisci la password.
+5. Una volta connesso, torna indietro e premi su **Your Network Info** per conoscere l'indirizzo IP assegnato alla console.
+
+Ora che la console è connessa, possiamo accedervi via SSH per installare Zaparoo Core.
 
 [↑ Torna all'indice](#indice-del-tutorial)
 
