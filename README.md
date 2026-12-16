@@ -226,7 +226,7 @@ Una volta connessi alla console, digitiamo questo comando:
 curl -fsSL https://zaparoo.org/install.sh | bash
 ```
 
-Se tutto funziona, comparirà un messaggio di conferma dell'avvenuta installazione. Per qualsiasi dubbio puoi consultare la [guida ufficiale per Linux](https://zaparoo.org/docs/platforms/linux/).
+Se tutto funziona, comparirà un messaggio di conferma dell'avvenuta installazione. Per qualsiasi dubbio puoi consultare la [guida ufficiale per Linux](https://zaparoo.org/docs/platforms/linux/) del progetto Zaparoo.
 
 ### Associazione con lo smartphone
 
