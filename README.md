@@ -328,7 +328,84 @@ Ora possiamo spegnere la console e procedere con il passo successivo: montare il
 
 ## 4. Stampa 3D e assemblaggio
 
-*(in arrivo)*
+### Stampa delle parti
+
+Puoi scaricare il progetto per la stampa 3D dal seguente link: **disponibile a breve**.
+
+Il progetto comprende 3 parti:
+
+- **Slot cartuccia**, in cui inserire il lettore PN532
+- **Coperchio**
+- **Cartuccia**
+
+### Fissaggio dello slot
+
+Posiziona un pezzo di **biadesivo potente** sul retro della console, come in foto, e incolla lo slot per le cartucce.
+
+<p align="center">
+  <img src="images/18.jpg" width="520" alt="Biadesivo applicato sull'etichetta sul retro della console">
+</p>
+
+### Montaggio del lettore PN532
+
+Posiziona un altro pezzo di biadesivo nel punto in cui andrai a fissare il lettore (per questo passaggio ne ho usato uno più sottile).
+
+<p align="center">
+  <img src="images/19.jpg" width="520" alt="Biadesivo applicato all'interno dello slot, nella sede del lettore">
+</p>
+
+Fissa il lettore PN532.
+
+<p align="center">
+  <img src="images/20.jpg" width="520" alt="Lettore PN532 fissato all'interno dello slot">
+</p>
+
+### Passaggio del cavo USB
+
+> [!IMPORTANT]
+> Esegui questi passaggi **a console spenta** e fai attenzione a non forare, piegare o schiacciare la batteria.
+
+Collega il cavo USB al lettore e chiudi lo slot con il suo coperchio.
+
+<p align="center">
+  <img src="images/21.jpg" height="450" alt="Cavo flat collegato al lettore PN532">
+</p>
+
+<p align="center">
+  <img src="images/22.jpg" width="520" alt="Slot chiuso con il coperchio con il logo GAME BOLT">
+</p>
+
+Fai passare il cavo **sotto la batteria**, nel vano batteria, come nelle foto.
+
+<p align="center">
+  <img src="images/23.jpg" width="520" alt="Cavo flat collegato alla porta della console, con il vano batteria aperto">
+</p>
+
+<p align="center">
+  <img src="images/24.jpg" width="520" alt="Cavo flat sistemato nel vano batteria, sotto la sede della batteria">
+</p>
+
+<p align="center">
+  <img src="images/25.jpg" width="520" alt="Batteria rimessa nel vano sopra il cavo flat">
+</p>
+
+### Chiusura del vano batteria
+
+Con le tronchesi ho realizzato **2 intagli** nel coperchio del vano batteria per far passare il cavo.
+
+<p align="center">
+  <img src="images/26.jpg" width="520" alt="Coperchio del vano batteria chiuso, con il cavo che passa nei due intagli">
+</p>
+
+> [!NOTE]
+> In futuro proverò a realizzare un coperchio alternativo da stampare in 3D, per sostituire quello originale.
+
+### Risultato finale
+
+<p align="center">
+  <img src="images/27.jpg" height="450" alt="Fronte della console completata con la schermata di avvio GAME BOLT">
+  <img src="images/28.jpg" height="450" alt="Retro della console completata con il lettore acceso">
+</p>
 
 [↑ Torna all'indice](#indice-del-tutorial)
 
