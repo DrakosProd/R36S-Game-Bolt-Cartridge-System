@@ -199,7 +199,79 @@ Ora che la console è connessa, possiamo accedervi via SSH per installare Zaparo
 
 ## 3. Installazione di Zaparoo Core
 
-*(in arrivo)*
+### Abilitare i servizi remoti
+
+Per poter accedere alla console via SSH, in dArkOSRE dobbiamo abilitare i servizi remoti:
+
+**START → OPTIONS → Enable Remote Services**
+
+Comparirà una schermata che conferma l'attivazione dei servizi e mostra l'indirizzo IP della console.
+
+### Connessione via SSH
+
+- **Windows:** possiamo usare [PuTTY](https://www.putty.org/), inserendo l'indirizzo IP della console, con utente `ark`.
+- **Linux:** colleghiamoci da terminale con il comando seguente, sostituendo `IP-DELLA-CONSOLE` con l'indirizzo mostrato sulla console.
+
+```bash
+ssh ark@IP-DELLA-CONSOLE
+```
+
+La password predefinita è `ark`.
+
+### Installazione di Zaparoo Core
+
+Una volta connessi alla console, digitiamo questo comando:
+
+```bash
+curl -fsSL https://zaparoo.org/install.sh | bash
+```
+
+Se tutto funziona, comparirà un messaggio di conferma dell'avvenuta installazione. Per qualsiasi dubbio puoi consultare la [guida ufficiale per Linux](https://zaparoo.org/docs/platforms/linux/).
+
+### Associazione con lo smartphone
+
+Ora dobbiamo associare la console all'app Zaparoo installata sullo smartphone.
+
+1. Con lo smartphone collegato **alla stessa rete della console**, apri l'app Zaparoo, scegli **New Device** e inserisci l'indirizzo IP della console.
+2. Contemporaneamente, nella shell SSH digita:
+
+   ```bash
+   cd .config/zaparoo
+   ./zaparoo
+   ```
+
+3. Il programma nel terminale chiederà di attivare la sicurezza: accetta e digita il PIN che compare nell'app sullo smartphone.
+
+Se tutto va a buon fine, i due dispositivi saranno connessi. Nelle volte successive l'app si collegherà automaticamente, senza dover ripetere la procedura.
+
+### Scansione dei giochi
+
+Se hai già copiato alcuni giochi nelle rispettive cartelle, puoi fare subito una scansione con l'app. Altrimenti spegni la console, copia le ROM e poi esegui la scansione:
+
+**SETTINGS → UPDATE MEDIA DATABASE**
+
+Ora siamo pronti a programmare i tag NFC (vedi [Tag NFC e cartucce](#5-tag-nfc-e-cartucce)).
+
+> [!IMPORTANT]
+> Ogni volta che aggiungi giochi, programmi un tag o modifichi le ROM, dovrai scollegare il lettore NFC, ricollegare la console alla rete tramite l'adattatore Wi-Fi ed eseguire una nuova scansione.
+
+### Chiusura automatica del gioco
+
+Prima di scollegarci, modifichiamo la configurazione di Zaparoo in modo che il gioco si chiuda automaticamente quando la cartuccia viene rimossa (per impostazione predefinita non succede).
+
+```bash
+sudo nano /home/ark/.config/zaparoo/config.toml
+```
+
+Sostituisci `mode = 'tap'` con:
+
+```toml
+mode = 'hold'
+```
+
+Premi **CTRL + X** per uscire, poi **Y** e **INVIO** per salvare.
+
+Ora possiamo spegnere la console e procedere con il passo successivo: montare il lettore NFC USB nel case stampato in 3D.
 
 [↑ Torna all'indice](#indice-del-tutorial)
 
