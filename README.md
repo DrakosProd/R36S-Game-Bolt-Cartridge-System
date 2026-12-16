@@ -46,6 +46,7 @@ Ho scelto dArkOSRE perché secondo me è la migliore versione di Linux per quest
 Clicca su una voce per saltare direttamente al passo che ti interessa.
 
 1. [Materiale necessario](#1-materiale-necessario)
+   - [Console](#console)
    - [Lettore NFC](#lettore-nfc)
    - [Adattatore Wi-Fi USB](#adattatore-wi-fi-usb)
    - [Cavo flat USB-C](#cavo-flat-usb-c)
@@ -143,7 +144,11 @@ Servono per **tagliare il coperchio originale del vano batteria**, in modo da fa
 
 ### Stampe 3D
 
-Link MakerWorld al progetto 3D: **[DA INSERIRE]**
+<p align="center">
+  <img src="images/13.jpg" width="560" alt="Le parti del case GAME BOLT stampate in 3D">
+</p>
+
+Link MakerWorld al progetto 3D: **[DA INSERIRE]** *(il progetto sarà pubblicato al completamento del tutorial)*
 
 ---
 
