@@ -413,6 +413,34 @@ Con le tronchesi ho realizzato **2 intagli** nel coperchio del vano batteria per
 
 ## 5. Tag NFC e cartucce
 
-*(in arrivo)*
+Su ogni cartuccia va applicato un **tag NFC adesivo**, che può poi essere coperto dall'etichetta con la cover del gioco.
+
+I tag si programmano **uno alla volta** con l'app Zaparoo sullo smartphone, dopo aver aggiornato la libreria dei giochi come descritto in precedenza.
+
+> [!TIP]
+> Su un tag si possono scrivere anche comandi specifici: per questo rimando alla [guida dell'app Zaparoo](https://zaparoo.org/docs/app/).
+
+### Preparazione
+
+1. Scollega il lettore NFC dalla porta OTG e collega l'adattatore Wi-Fi USB.
+2. Verifica che la console e lo smartphone siano collegati **alla stessa rete**.
+3. Attiva l'**NFC** sullo smartphone.
+
+### Programmazione del tag
+
+1. Apri l'app Zaparoo e, se necessario, aggiorna la libreria: **SETTINGS → UPDATE MEDIA DATABASE**.
+2. Vai su **CREATE → SEARCH FOR MEDIA** e scegli il gioco da scrivere sul tag.
+3. Premi **WRITE TO TAG** e avvicina lo smartphone al tag.
+4. Quando ricevi la conferma di avvenuta scrittura, attacca il tag alla cartuccia.
+
+### Prova
+
+Scollega l'adattatore Wi-Fi, ricollega il lettore NFC e inserisci la cartuccia: il gioco deve avviarsi, e chiudersi quando la rimuovi.
+
+### Risultato finale
+
+<p align="center">
+  <img src="images/32.jpg" width="800" alt="Cartucce GAME BOLT: il tag NFC applicato, il lato con il logo e le cartucce con le etichette dei giochi">
+</p>
 
 [↑ Torna all'indice](#indice-del-tutorial)
