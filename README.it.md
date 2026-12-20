@@ -158,7 +158,7 @@ Servono per **tagliare il coperchio originale del vano batteria**, in modo da fa
   <img src="images/13.jpg" width="560" alt="Le parti del case GAME BOLT stampate in 3D">
 </p>
 
-Link MakerWorld al progetto 3D: **[DA INSERIRE]** *(il progetto sarà pubblicato al completamento del tutorial)*
+Link MakerWorld al progetto 3D: [MAKERWORLD](https://makerworld.com/it/models/3869721-game-bolt-nfc-cartridge-system-for-r36s)
 
 ---
 
@@ -340,8 +340,7 @@ Ora possiamo spegnere la console e procedere con il passo successivo: montare il
 
 ### Stampa delle parti
 
-Puoi scaricare il progetto per la stampa 3D dal seguente link: **disponibile a breve**.
-
+Puoi scaricare il progetto per la stampa 3D dal seguente link: [MAKERWORLD](https://makerworld.com/it/models/3869721-game-bolt-nfc-cartridge-system-for-r36s)
 Il progetto comprende 3 parti:
 
 - **Slot cartuccia**, in cui inserire il lettore PN532
