@@ -454,3 +454,11 @@ Scollega l'adattatore Wi-Fi, ricollega il lettore NFC e inserisci la cartuccia: 
 </p>
 
 [↑ Torna all'indice](#indice-del-tutorial)
+
+---
+
+## Licenza
+
+Questo progetto è rilasciato con [licenza MIT](LICENSE).
+
+I nomi dei giochi, i loghi e le copertine che compaiono nelle foto appartengono ai rispettivi proprietari e non sono inclusi nel progetto.
