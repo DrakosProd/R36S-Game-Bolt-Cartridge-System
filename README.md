@@ -1,4 +1,4 @@
-#R36S - GAME BOLT – Cartridge System
+# R36S - GAME BOLT – Cartridge System
 
 <p align="center">
   <img src="assets/splash.gif" width="520" alt="Animazione GAME BOLT Cartridge System">
