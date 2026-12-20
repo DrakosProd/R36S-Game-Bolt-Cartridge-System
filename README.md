@@ -158,7 +158,7 @@ You need them to **cut the original battery compartment cover**, so the USB cabl
   <img src="images/13.jpg" width="560" alt="The 3D-printed parts of the GAME BOLT case">
 </p>
 
-MakerWorld link to the 3D project: - [MAEKERWORLD](https://makerworld.com/it/models/3869721-game-bolt-nfc-cartridge-system-for-r36s)
+MakerWorld link to the 3D project: - [MAKER WORLD](https://makerworld.com/it/models/3869721-game-bolt-nfc-cartridge-system-for-r36s)
 
 ---
 
