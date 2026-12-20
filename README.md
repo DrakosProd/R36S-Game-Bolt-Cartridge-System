@@ -454,3 +454,11 @@ Unplug the Wi-Fi adapter, plug the NFC reader back in and insert the cartridge: 
 </p>
 
 [↑ Back to the table of contents](#table-of-contents)
+
+---
+
+## License
+
+This project is released under the [MIT License](LICENSE).
+
+Game names, logos and cover art shown in the photos belong to their respective owners and are not included in this project.
