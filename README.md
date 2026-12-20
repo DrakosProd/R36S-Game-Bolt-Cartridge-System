@@ -1,452 +1,456 @@
 # R36S - GAME BOLT – Cartridge System
 
 <p align="center">
-  <img src="assets/splash.gif" width="520" alt="Animazione GAME BOLT Cartridge System">
+  🇬🇧 <b>English</b> &nbsp;|&nbsp; 🇮🇹 <a href="README.it.md">Italiano</a>
+</p>
+
+<p align="center">
+  <img src="assets/splash.gif" width="520" alt="GAME BOLT Cartridge System animation">
 </p>
 
 <div align="center">
   <video src="https://github.com/user-attachments/assets/06e29b12-c57f-4f8c-ae15-210f3e2ca5ad" width="360" controls>
-    Il tuo browser non supporta il tag video.
+    Your browser does not support the video tag.
   </video>
 </div>
 
 <p align="center">
-  <img src="images/boot.gif" height="300" alt="Animazione di avvio: la cartuccia viene inserita e compare il logo GAME BOLT">
+  <img src="images/boot.gif" height="300" alt="Boot animation: the cartridge is inserted and the GAME BOLT logo appears">
 </p>
 
-Con questo progetto potrai convertire la tua console **R36S** (e cloni vari) in un **sistema a cartuccia**, dando quel feeling retrò tanto amato dai collezionisti e dai videogiocatori.
+With this project you can turn your **R36S** console (and its many clones) into a **cartridge system**, with the retro feel loved by collectors and gamers alike.
 
-Il risultato finale è una console che **lancia il gioco quando inserisci la cartuccia e lo chiude quando la rimuovi**.
+The end result is a console that **launches the game when you insert the cartridge and closes it when you remove it**.
 
 <p align="center">
-  <img src="images/cover.png" height="350" alt="A sinistra la console R36S con il case GAME BOLT e la schermata di avvio, a destra la cartuccia inserita nel case stampato in 3D">
+  <img src="images/cover.png" height="350" alt="On the left, the R36S console with the GAME BOLT case and the boot screen; on the right, the cartridge inserted in the 3D-printed case">
 </p>
 
-## Come funziona
+## How it works
 
-Un lettore USB **PN532** collegato alla porta OTG della console comunica con **Zaparoo Core**. Ogni cartuccia contiene un **tag NFC**, programmato con la companion app di Zaparoo installata su uno smartphone.
+A **PN532** USB reader connected to the console's OTG port talks to **Zaparoo Core**. Each cartridge contains an **NFC tag**, programmed with the Zaparoo companion app installed on a smartphone.
 
-## Progetti su cui si basa
+## Projects this is built on
 
-Questo progetto si appoggia a due progetti fantastici, che ringrazio:
+This project builds on two fantastic projects, which I'd like to thank:
 
-- **dArkOSRE** – il sistema operativo della console: <https://github.com/southoz/dArkOSRE-R36>
-- **Zaparoo** – il sistema che lega i tag NFC ai giochi: <https://zaparoo.org/> · <https://github.com/ZaparooProject/zaparoo-core>
+- **dArkOSRE** – the console's operating system: <https://github.com/southoz/dArkOSRE-R36>
+- **Zaparoo** – the system that links NFC tags to games: <https://zaparoo.org/> · <https://github.com/ZaparooProject/zaparoo-core>
 
-Ho scelto dArkOSRE perché secondo me è la migliore versione di Linux per questo economico e stupendo dispositivo, e perché supporta nativamente molti adattatori Wi-Fi USB. La connessione alla rete è un passaggio indispensabile: permette di scaricare e installare Zaparoo Core direttamente dal terminale della console.
+I chose dArkOSRE because, in my opinion, it is the best Linux distribution for this cheap and wonderful device, and because it natively supports many USB Wi-Fi adapters. A network connection is essential: it lets you download and install Zaparoo Core directly from the console's terminal.
 
-## Avvertenze importanti
+## Important warnings
 
 > [!WARNING]
-> In commercio esistono **numerosi cloni** della R36S (la mia, per esempio, è un clone). Per questo è fondamentale **seguire scrupolosamente il tutorial di installazione di dArkOSRE** sul proprio dispositivo.
+> There are **many clones** of the R36S on the market (mine, for example, is a clone). For this reason it is essential to **follow the dArkOSRE installation tutorial carefully** on your own device.
 >
-> È **tassativo fare un backup, almeno della partizione BOOT**, che contiene i file `.dtb` originali adatti al tuo display.
+> It is **mandatory to make a backup, at least of the BOOT partition**, which contains the original `.dtb` files suited to your display.
 >
-> Non mi assumo alcuna responsabilità per eventuali danni, blocchi (brick) o malfunzionamenti della console dovuti a un'errata installazione del sistema operativo o all'uso di questo tutorial.
+> I accept no responsibility for any damage, bricking or malfunction of the console caused by an incorrect installation of the operating system or by the use of this tutorial.
 
 > [!NOTE]
-> Questo progetto non include ROM, BIOS né immagini del sistema operativo. Procurati i giochi nel rispetto delle leggi sul diritto d'autore del tuo Paese.
+> This project does not include ROMs, BIOS files or operating system images. Obtain your games in compliance with the copyright laws of your country.
 
-## Indice del tutorial
+## Table of contents
 
-Clicca su una voce per saltare direttamente al passo che ti interessa.
+Click an entry to jump straight to the step you are interested in.
 
-1. [Materiale necessario](#1-materiale-necessario)
+1. [Materials needed](#1-materials-needed)
    - [Console](#console)
-   - [Lettore NFC](#lettore-nfc)
-   - [Adattatore Wi-Fi USB](#adattatore-wi-fi-usb)
-   - [Cavo flat USB-C](#cavo-flat-usb-c)
-   - [Tronchesi](#tronchesi)
-   - [Stampe 3D](#stampe-3d)
-   - [Tag NFC adesivi](#tag-nfc-adesivi)
-2. [Installazione di dArkOSRE e connessione Wi-Fi](#2-installazione-di-darkosre-e-connessione-wi-fi)
-3. [Installazione di Zaparoo Core](#3-installazione-di-zaparoo-core)
-4. [Stampa 3D e assemblaggio](#4-stampa-3d-e-assemblaggio)
-5. [Tag NFC e cartucce](#5-tag-nfc-e-cartucce)
+   - [NFC reader](#nfc-reader)
+   - [USB Wi-Fi adapter](#usb-wi-fi-adapter)
+   - [USB-C flat cable](#usb-c-flat-cable)
+   - [Cutting pliers](#cutting-pliers)
+   - [3D prints](#3d-prints)
+   - [Adhesive NFC tags](#adhesive-nfc-tags)
+2. [Installing dArkOSRE and connecting to Wi-Fi](#2-installing-darkosre-and-connecting-to-wi-fi)
+3. [Installing Zaparoo Core](#3-installing-zaparoo-core)
+4. [3D printing and assembly](#4-3d-printing-and-assembly)
+5. [NFC tags and cartridges](#5-nfc-tags-and-cartridges)
 
 ---
 
-## 1. Materiale necessario
+## 1. Materials needed
 
 <p align="center">
-  <img src="images/0.jpg" width="520" alt="Tutto il materiale del progetto: console, lettore NFC, cavo flat, adattatori, tag NFC e parti stampate in 3D">
+  <img src="images/0.jpg" width="520" alt="All the materials for the project: console, NFC reader, flat cable, adapters, NFC tags and 3D-printed parts">
 </p>
 
-### Elenco
+### List
 
-- Console **R36S o clone** (con dArkOSRE installato)
-- **Lettore USB PN532**
-- **Adattatore Wi-Fi USB** compatibile
-- **Adattatore OTG USB-C**
-- **Cavo flat** USB-C maschio – USB-C maschio
-- **Stampe 3D**
-- **Tag NFC adesivi**
-- **Nastro biadesivo**
-- **Tronchesi**
-- **Smartphone** Android o iOS (per la companion app di Zaparoo)
-- **Computer** per collegarsi via SSH alla console
+- **R36S console or clone** (with dArkOSRE installed)
+- **PN532 USB reader**
+- Compatible **USB Wi-Fi adapter**
+- **USB-C OTG adapter**
+- **Flat cable**, USB-C male – USB-C male
+- **3D prints**
+- **Adhesive NFC tags**
+- **Double-sided tape**
+- **Cutting pliers**
+- **Smartphone**, Android or iOS (for the Zaparoo companion app)
+- **Computer** to connect to the console via SSH
 
 ---
 ### Console
 
-Esistono in commercio numerosi cloni della console R36s, non è un grosso problema a patto che si esegua un backup prima di procedere con l'installazione di dArkOSRE e che si segua scrupolosamente il tutorial del progetto originale linkato nella sezione seguente.
+There are many clones of the R36S console on the market. This isn't a big problem, as long as you make a backup before installing dArkOSRE and carefully follow the original project's tutorial, linked in the next section.
 
 <p align="center">
-  <img src="images/12.png" width="560" alt="Console R36s o eventuale clone supportato da dArkOSRE">
+  <img src="images/12.png" width="560" alt="R36S console or a clone supported by dArkOSRE">
 </p>
 
-### Lettore NFC
+### NFC reader
 
-Ho utilizzato questo lettore USB PN532 perché **non necessita di un convertitore USB-seriale** ed è supportato nativamente dal sistema operativo dArkOSRE che andremo a installare.
+I used this PN532 USB reader because it **doesn't need a USB-to-serial converter** and it is natively supported by the dArkOSRE operating system that we are going to install.
 
 <p align="center">
-  <img src="images/2.jpg" width="560" alt="Lettore NFC PN532 con connettore USB-C montato nel case stampato in 3D">
+  <img src="images/2.jpg" width="560" alt="PN532 NFC reader with USB-C connector mounted in the 3D-printed case">
 </p>
 
 - [Amazon](https://www.amazon.it/dp/B0FKH38Z6H)
-- [AliExpress](https://it.aliexpress.com/item/1005009620997397.html)
+- [AliExpress](https://www.aliexpress.com/item/1005009620997397.html)
 
 ---
 
-### Adattatore Wi-Fi USB
+### USB Wi-Fi adapter
 
-Io ho usato un **TP-Link T3U**, collegato alla console tramite un adattatore **USB-C → USB OTG**.
+I used a **TP-Link T3U**, connected to the console through a **USB-C → USB OTG** adapter.
 
 <p align="center">
-  <img src="images/3.jpg" width="480" alt="Adattatore Wi-Fi USB collegato alla console tramite adattatore OTG">
+  <img src="images/3.jpg" width="480" alt="USB Wi-Fi adapter connected to the console through an OTG adapter">
 </p>
 
 - [Amazon](https://www.amazon.it/dp/B09SGJRKBW)
 
 > [!TIP]
-> Se vuoi usare un **adattatore diverso dal mio**, prima di acquistarlo fai una ricerca per verificare che sia compatibile con la R36S e con dArkOSRE. Ad esempio cerca il nome del modello insieme a "R36S" o "ArkOS", e controlla il **chipset** dell'adattatore: la compatibilità dipende soprattutto da quello.
+> If you want to use an **adapter different from mine**, do some research before buying it to check that it is compatible with the R36S and dArkOSRE. For example, search for the model name together with "R36S" or "ArkOS", and check the adapter's **chipset**: compatibility depends mostly on that.
 
 ---
 
-### Cavo flat USB-C
+### USB-C flat cable
 
-Cavo ultra flat USB-C maschio–maschio con connettori a 90°. Si può usare un qualsiasi cavo USB-C maschio–maschio, ma per una soluzione più pulita possibile ho trovato che questo cavo sia il **miglior compromesso**. Il mio è da **20 cm**, ma potrebbe andare bene anche da 15 cm.
+Ultra flat USB-C male–male cable with 90° connectors. Any USB-C male–male cable will do, but for the cleanest possible result I found this cable to be the **best compromise**. Mine is **20 cm** long, but 15 cm could work as well.
 
 > [!IMPORTANT]
-> Il cavo deve trasportare **anche i dati**, non solo la ricarica. Con un cavo "solo ricarica" il lettore si accende ma non viene rilevato dalla console.
+> The cable must carry **data as well**, not just charge. With a "charge-only" cable the reader powers on but is not detected by the console.
 
 <p align="center">
-  <img src="images/4.jpg" width="480" alt="Cavo ultra flat USB-C con connettori a 90 gradi">
+  <img src="images/4.jpg" width="480" alt="Ultra flat USB-C cable with 90-degree connectors">
 </p>
 
 - [Amazon](https://www.amazon.it/dp/B0H11F9812)
 
 ---
 
-### Tronchesi
+### Cutting pliers
 
-Servono per **tagliare il coperchio originale del vano batteria**, in modo da far passare il cavo USB.
+You need them to **cut the original battery compartment cover**, so the USB cable can pass through.
 
 <p align="center">
-  <img src="images/5.jpg" width="520" alt="Coperchio del vano batteria con la tacca tagliata per far passare il cavo">
+  <img src="images/5.jpg" width="520" alt="Battery compartment cover with the notch cut to let the cable through">
 </p>
 
 ---
 
-### Stampe 3D
+### 3D prints
 
 <p align="center">
-  <img src="images/13.jpg" width="560" alt="Le parti del case GAME BOLT stampate in 3D">
+  <img src="images/13.jpg" width="560" alt="The 3D-printed parts of the GAME BOLT case">
 </p>
 
-Link MakerWorld al progetto 3D: **[DA INSERIRE]** *(il progetto sarà pubblicato al completamento del tutorial)*
+MakerWorld link to the 3D project: **[TO BE ADDED]** *(the project will be published once the tutorial is complete)*
 
 ---
 
-### Tag NFC adesivi
+### Adhesive NFC tags
 
-Servono tag **NTAG213** adesivi da **25 mm**, che andranno incollati sulle cartucce (potrai incollare sopra l'etichetta personalizzata del gioco per nasconderlo).
+You need adhesive **NTAG213** tags, **25 mm** in size, which are stuck onto the cartridges (you can stick the custom game label on top to hide them).
 
 <p align="center">
-  <img src="images/6.jpg" width="400" alt="Rotolo di tag NFC adesivi">
+  <img src="images/6.jpg" width="400" alt="Roll of adhesive NFC tags">
 </p>
 
 - [Amazon](https://www.amazon.it/dp/B0GRGSL7BG)
 
 ---
 
-[↑ Torna all'indice](#indice-del-tutorial)
+[↑ Back to the table of contents](#table-of-contents)
 
-## 2. Installazione di dArkOSRE e connessione Wi-Fi
+## 2. Installing dArkOSRE and connecting to Wi-Fi
 
-### Installazione di dArkOSRE
+### Installing dArkOSRE
 
-1. Scarica l'ultima release di dArkOSRE: <https://github.com/southoz/dArkOSRE-R36/releases>
-2. Installala seguendo **scrupolosamente** la guida ufficiale: <https://github.com/southoz/dArkOSRE-R36/wiki/Firmware-Installation>
+1. Download the latest dArkOSRE release: <https://github.com/southoz/dArkOSRE-R36/releases>
+2. Install it by following the official guide **carefully**: <https://github.com/southoz/dArkOSRE-R36/wiki/Firmware-Installation>
 
 > [!NOTE]
-> Potrebbe essere necessario aprire la console per identificare il modello del clone che possiedi.
+> You may need to open the console to identify the model of the clone you own.
 
-### Connessione Wi-Fi
+### Wi-Fi connection
 
-Una volta installato il nuovo sistema operativo, possiamo configurare il Wi-Fi.
+Once the new operating system is installed, we can set up Wi-Fi.
 
-1. **A console spenta**, collega l'adattatore Wi-Fi USB alla porta OTG della console tramite l'adattatore USB-C.
+1. **With the console turned off**, plug the USB Wi-Fi adapter into the console's OTG port through the USB-C adapter.
 
 <p align="center">
-  <img src="images/3.jpg" width="480" alt="Adattatore Wi-Fi USB collegato alla porta OTG della console">
+  <img src="images/3.jpg" width="480" alt="USB Wi-Fi adapter connected to the console's OTG port">
 </p>
 
-2. Accendi la console.
-3. Premi **START → OPTIONS → WIFI → CONNECT TO NEW WIFI NETWORK**. Se compaiono le reti rilevate, l'adattatore è supportato dal sistema operativo.
-4. Seleziona la tua rete e inserisci la password.
-5. Una volta connesso, torna indietro e premi su **Your Network Info** per conoscere l'indirizzo IP assegnato alla console.
+2. Turn the console on.
+3. Press **START → OPTIONS → WIFI → CONNECT TO NEW WIFI NETWORK**. If the detected networks appear, the adapter is supported by the operating system.
+4. Select your network and enter the password.
+5. Once connected, go back and select **Your Network Info** to see the IP address assigned to the console.
 
-Ora che la console è connessa, possiamo accedervi via SSH per installare Zaparoo Core.
+Now that the console is connected, we can access it via SSH to install Zaparoo Core.
 
-[↑ Torna all'indice](#indice-del-tutorial)
+[↑ Back to the table of contents](#table-of-contents)
 
 ---
 
-## 3. Installazione di Zaparoo Core
+## 3. Installing Zaparoo Core
 
-### Abilitare i servizi remoti
+### Enabling remote services
 
-Per poter accedere alla console via SSH, in dArkOSRE dobbiamo abilitare i servizi remoti:
+To access the console via SSH, we need to enable remote services in dArkOSRE:
 
 **START → OPTIONS → Enable Remote Services**
 
-Comparirà una schermata che conferma l'attivazione dei servizi e mostra l'indirizzo IP della console.
+A screen will confirm that the services are enabled and show the console's IP address.
 
-### Connessione via SSH
+### Connecting via SSH
 
-- **Windows:** possiamo usare PuTTY [DOWNLOAD QUI](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html), inserendo l'indirizzo IP della console, con utente `ark` e password `ark`.
-- **Linux:** colleghiamoci da terminale con il comando seguente, sostituendo `IP-DELLA-CONSOLE` con l'indirizzo mostrato sulla console.
+- **Windows:** you can use PuTTY ([download here](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)), entering the console's IP address, with user `ark` and password `ark`.
+- **Linux:** connect from a terminal with the following command, replacing `CONSOLE-IP` with the address shown on the console.
 
 ```bash
-ssh ark@IP-DELLA-CONSOLE
+ssh ark@CONSOLE-IP
 ```
 
-La password predefinita è `ark`.
+The default password is `ark`.
 
-### Installazione di Zaparoo Core
+### Installing Zaparoo Core
 
-Una volta connessi alla console, digitiamo questo comando:
+Once connected to the console, type this command:
 
 ```bash
 curl -fsSL https://zaparoo.org/install.sh | bash
 ```
 
-Se tutto funziona, comparirà un messaggio di conferma dell'avvenuta installazione. Per qualsiasi dubbio puoi consultare la [guida ufficiale per Linux](https://zaparoo.org/docs/platforms/linux/) del progetto Zaparoo.
+If everything works, a message will confirm that the installation is complete. If in doubt, you can consult the Zaparoo project's [official Linux guide](https://zaparoo.org/docs/platforms/linux/).
 
-### Associazione con lo smartphone
+### Pairing with your smartphone
 
-Ora dobbiamo associare la console all'app Zaparoo installata sullo smartphone.
+Now we need to pair the console with the Zaparoo app installed on your smartphone.
 
-#### Sulla console (shell SSH)
+#### On the console (SSH shell)
 
-Avvia l'interfaccia di Zaparoo:
+Start the Zaparoo interface:
 
 ```bash
 cd .config/zaparoo
 ./zaparoo
 ```
 
-**1.** Vai su **Settings**.
+**1.** Go to **Settings**.
 
 <p align="center">
-  <img src="images/9.png" width="640" alt="Menu principale di Zaparoo nel terminale con la voce Settings selezionata">
+  <img src="images/9.png" width="640" alt="Zaparoo main menu in the terminal with Settings selected">
 </p>
 
-**2.** Scegli **Clients**.
+**2.** Choose **Clients**.
 
 <p align="center">
-  <img src="images/10.png" width="360" alt="Menu delle impostazioni con la voce Clients selezionata">
+  <img src="images/10.png" width="360" alt="Settings menu with Clients selected">
 </p>
 
-**3.** Seleziona **Pair**, poi **Admin**.
+**3.** Select **Pair**, then **Admin**.
 
 <p align="center">
-  <img src="images/11.png" width="640" alt="Pulsante Pair per associare un nuovo client">
+  <img src="images/11.png" width="640" alt="Pair button used to pair a new client">
 </p>
 
-**4.** Comparirà il PIN da inserire nell'app sullo smartphone. Il PIN scade dopo pochi minuti.
+**4.** The PIN to enter in the smartphone app will appear. The PIN expires after a few minutes.
 
 <p align="center">
-  <img src="images/13.png" width="480" alt="Finestra Pair Client con il PIN di associazione">
+  <img src="images/13.png" width="480" alt="Pair Client window showing the pairing PIN">
 </p>
 
-#### Sullo smartphone
+#### On the smartphone
 
-Con lo smartphone collegato **alla stessa rete della console**, apri l'app Zaparoo.
+With your smartphone connected to the **same network as the console**, open the Zaparoo app.
 
-**5.** Tocca **Connect**.
+**5.** Tap **Connect**.
 
 <p align="center">
-  <img src="images/14.jpg" width="360" alt="App Zaparoo non connessa, con il pulsante Connect">
+  <img src="images/14.jpg" width="360" alt="Zaparoo app not connected, with the Connect button">
 </p>
 
-**6.** Seleziona la tua console, che dovrebbe essere rilevata automaticamente.
+**6.** Select your console, which should be detected automatically.
 
 <p align="center">
-  <img src="images/15.jpg" width="360" alt="Elenco dei nuovi dispositivi con la console darkosre-r36">
+  <img src="images/15.jpg" width="360" alt="List of new devices showing the darkosre-r36 console">
 </p>
 
-**7.** Tocca il **simbolo della chiave** e inserisci il PIN mostrato sulla console.
+**7.** Tap the **key icon** and enter the PIN shown on the console.
 
 <p align="center">
-  <img src="images/16.jpg" width="360" alt="Simbolo della chiave accanto alla console, indicato da una freccia rossa">
+  <img src="images/16.jpg" width="360" alt="Key icon next to the console, marked with a red arrow">
 </p>
 
-Se tutto va a buon fine, i due dispositivi saranno connessi. Nelle volte successive l'app si collegherà automaticamente, senza dover ripetere la procedura.
+If everything goes well, the two devices will be connected. Next time the app will connect automatically, without repeating the procedure.
 
 <p align="center">
-  <img src="images/17.jpg" width="360" alt="App Zaparoo connessa alla console darkosre-r36">
+  <img src="images/17.jpg" width="360" alt="Zaparoo app connected to the darkosre-r36 console">
 </p>
 
-### Scansione dei giochi
+### Scanning your games
 
-Se hai già copiato alcuni giochi nelle rispettive cartelle, puoi fare subito una scansione con l'app. Altrimenti spegni la console, copia le ROM e poi esegui la scansione:
+If you have already copied some games into their folders, you can scan right away with the app. Otherwise, turn off the console, copy the ROMs and then run the scan:
 
 **SETTINGS → UPDATE MEDIA DATABASE**
 
-Ora siamo pronti a programmare i tag NFC (vedi [Tag NFC e cartucce](#5-tag-nfc-e-cartucce)).
+Now we are ready to program the NFC tags (see [NFC tags and cartridges](#5-nfc-tags-and-cartridges)).
 
 > [!IMPORTANT]
-> Ogni volta che aggiungi giochi o vuoi programmare un nuovo tag, dovrai scollegare il lettore NFC, ricollegare la console alla rete tramite l'adattatore Wi-Fi ed eseguire una nuova scansione con l'app Zaparoo.
+> Every time you add games or want to program a new tag, you will need to unplug the NFC reader, reconnect the console to the network with the Wi-Fi adapter and run a new scan with the Zaparoo app.
 
-### Chiusura automatica del gioco
+### Automatically closing the game
 
-Prima di scollegarci, modifichiamo la configurazione di Zaparoo in modo che il gioco si chiuda automaticamente quando la cartuccia viene rimossa (per impostazione predefinita non succede).
+Before disconnecting, let's edit the Zaparoo configuration so that the game closes automatically when the cartridge is removed (by default it doesn't).
 
 ```bash
 sudo nano /home/ark/.config/zaparoo/config.toml
 ```
 
-Sostituisci `mode = 'tap'` con:
+Replace `mode = 'tap'` with:
 
 ```toml
 mode = 'hold'
 ```
 
-Premi **CTRL + X** per uscire, poi **Y** e **INVIO** per salvare.
+Press **CTRL + X** to exit, then **Y** and **ENTER** to save.
 
-Ora possiamo spegnere la console e procedere con il passo successivo: montare il lettore NFC USB nel case stampato in 3D.
+Now we can turn off the console and move on to the next step: mounting the USB NFC reader in the 3D-printed case.
 
-[↑ Torna all'indice](#indice-del-tutorial)
+[↑ Back to the table of contents](#table-of-contents)
 
 ---
 
-## 4. Stampa 3D e assemblaggio
+## 4. 3D printing and assembly
 
-### Stampa delle parti
+### Printing the parts
 
-Puoi scaricare il progetto per la stampa 3D dal seguente link: **disponibile a breve**.
+You can download the 3D printing project from the following link: **coming soon**.
 
-Il progetto comprende 3 parti:
+The project includes 3 parts:
 
-- **Slot cartuccia**, in cui inserire il lettore PN532
-- **Coperchio**
-- **Cartuccia**
+- **Cartridge slot**, where the PN532 reader is placed
+- **Cover**
+- **Cartridge**
 
-### Fissaggio dello slot
+### Fixing the slot
 
-Posiziona un pezzo di **biadesivo potente** sul retro della console, come in foto, e incolla lo slot per le cartucce.
-
-<p align="center">
-  <img src="images/18.jpg" width="520" alt="Biadesivo applicato sull'etichetta sul retro della console">
-</p>
-
-### Montaggio del lettore PN532
-
-Posiziona un altro pezzo di biadesivo nel punto in cui andrai a fissare il lettore (per questo passaggio ne ho usato uno più sottile).
+Place a piece of **strong double-sided tape** on the back of the console, as in the photo, and stick the cartridge slot on.
 
 <p align="center">
-  <img src="images/19.jpg" width="520" alt="Biadesivo applicato all'interno dello slot, nella sede del lettore">
+  <img src="images/18.jpg" width="520" alt="Double-sided tape applied over the label on the back of the console">
 </p>
 
-Fissa il lettore PN532.
+### Mounting the PN532 reader
+
+Place another piece of tape where you will fix the reader (for this step I used a thinner one).
 
 <p align="center">
-  <img src="images/20.jpg" width="520" alt="Lettore PN532 fissato all'interno dello slot">
+  <img src="images/19.jpg" width="520" alt="Double-sided tape applied inside the slot, in the reader's seat">
 </p>
 
-### Passaggio del cavo USB
+Fix the PN532 reader in place.
+
+<p align="center">
+  <img src="images/20.jpg" width="520" alt="PN532 reader fixed inside the slot">
+</p>
+
+### Routing the USB cable
 
 > [!IMPORTANT]
-> Esegui questi passaggi **a console spenta** e fai attenzione a non forare, piegare o schiacciare la batteria.
+> Carry out these steps **with the console turned off** and take care not to puncture, bend or crush the battery.
 
-Collega il cavo USB al lettore e chiudi lo slot con il suo coperchio.
+Connect the USB cable to the reader and close the slot with its cover.
 
 <p align="center">
-  <img src="images/21.jpg" height="450" alt="Cavo flat collegato al lettore PN532">
+  <img src="images/21.jpg" height="450" alt="Flat cable connected to the PN532 reader">
 </p>
 
 <p align="center">
-  <img src="images/22.jpg" width="520" alt="Slot chiuso con il coperchio con il logo GAME BOLT">
+  <img src="images/22.jpg" width="520" alt="Slot closed with the cover bearing the GAME BOLT logo">
 </p>
 
-Fai passare il cavo **sotto la batteria**, nel vano batteria, come nelle foto.
+Route the cable **under the battery**, inside the battery compartment, as shown in the photos.
 
 <p align="center">
-  <img src="images/23.jpg" width="520" alt="Cavo flat collegato alla porta della console, con il vano batteria aperto">
-</p>
-
-<p align="center">
-  <img src="images/24.jpg" width="520" alt="Cavo flat sistemato nel vano batteria, sotto la sede della batteria">
+  <img src="images/23.jpg" width="520" alt="Flat cable connected to the console's port, with the battery compartment open">
 </p>
 
 <p align="center">
-  <img src="images/25.jpg" width="520" alt="Batteria rimessa nel vano sopra il cavo flat">
+  <img src="images/24.jpg" width="520" alt="Flat cable laid in the battery compartment, under the battery seat">
 </p>
 
-### Chiusura del vano batteria
+<p align="center">
+  <img src="images/25.jpg" width="520" alt="Battery put back in the compartment over the flat cable">
+</p>
 
-Con le tronchesi ho realizzato **2 intagli** nel coperchio del vano batteria per far passare il cavo.
+### Closing the battery compartment
+
+With the pliers I cut **2 notches** in the battery compartment cover to let the cable through.
 
 <p align="center">
-  <img src="images/26.jpg" width="520" alt="Coperchio del vano batteria chiuso, con il cavo che passa nei due intagli">
+  <img src="images/26.jpg" width="520" alt="Battery compartment cover closed, with the cable passing through the two notches">
 </p>
 
 > [!NOTE]
-> In futuro proverò a realizzare un coperchio alternativo da stampare in 3D, per sostituire quello originale.
+> In the future I will try to design an alternative 3D-printable cover to replace the original one.
 
-### Risultato finale
+### Final result
 
 <p align="center">
-  <img src="images/27.jpg" height="450" alt="Fronte della console completata con la schermata di avvio GAME BOLT">
-  <img src="images/28.jpg" height="450" alt="Retro della console completata con il lettore acceso">
+  <img src="images/27.jpg" height="450" alt="Front of the finished console showing the GAME BOLT boot screen">
+  <img src="images/28.jpg" height="450" alt="Back of the finished console with the reader lit up">
 </p>
 
-[↑ Torna all'indice](#indice-del-tutorial)
+[↑ Back to the table of contents](#table-of-contents)
 
 ---
 
-## 5. Tag NFC e cartucce
+## 5. NFC tags and cartridges
 
-Su ogni cartuccia va applicato un **tag NFC adesivo**, che può poi essere coperto dall'etichetta con la cover del gioco.
+An **adhesive NFC tag** goes on each cartridge, and can then be covered with the label showing the game's cover art.
 
-I tag si programmano **uno alla volta** con l'app Zaparoo sullo smartphone, dopo aver aggiornato la libreria dei giochi come descritto in precedenza.
+Tags are programmed **one at a time** with the Zaparoo app on your smartphone, after updating the games library as described earlier.
 
 > [!TIP]
-> Su un tag si possono scrivere anche comandi specifici: per questo rimando alla [guida dell'app Zaparoo](https://zaparoo.org/docs/app/).
+> You can also write specific commands to a tag: for that, see the [Zaparoo app guide](https://zaparoo.org/docs/app/).
 
-### Preparazione
+### Preparation
 
-1. Scollega il lettore NFC dalla porta OTG e collega l'adattatore Wi-Fi USB.
-2. Verifica che la console e lo smartphone siano collegati **alla stessa rete**.
-3. Attiva l'**NFC** sullo smartphone.
+1. Unplug the NFC reader from the OTG port and plug in the USB Wi-Fi adapter.
+2. Make sure the console and the smartphone are connected to the **same network**.
+3. Turn on **NFC** on your smartphone.
 
-### Programmazione del tag
+### Programming the tag
 
-1. Apri l'app Zaparoo e, se necessario, aggiorna la libreria: **SETTINGS → UPDATE MEDIA DATABASE**.
-2. Vai su **CREATE → SEARCH FOR MEDIA** e scegli il gioco da scrivere sul tag.
-3. Premi **WRITE TO TAG** e avvicina lo smartphone al tag.
-4. Quando ricevi la conferma di avvenuta scrittura, attacca il tag alla cartuccia.
+1. Open the Zaparoo app and, if needed, update the library: **SETTINGS → UPDATE MEDIA DATABASE**.
+2. Go to **CREATE → SEARCH FOR MEDIA** and choose the game to write to the tag.
+3. Tap **WRITE TO TAG** and hold your smartphone close to the tag.
+4. When you get the confirmation that the tag was written, stick it onto the cartridge.
 
-### Prova
+### Test
 
-Scollega l'adattatore Wi-Fi, ricollega il lettore NFC e inserisci la cartuccia: il gioco deve avviarsi, e chiudersi quando la rimuovi.
+Unplug the Wi-Fi adapter, plug the NFC reader back in and insert the cartridge: the game should start, and close when you remove it.
 
-### Risultato finale
+### Final result
 
 <p align="center">
-  <img src="images/32.jpg" width="800" alt="Cartucce GAME BOLT: il tag NFC applicato, il lato con il logo e le cartucce con le etichette dei giochi">
+  <img src="images/32.jpg" width="800" alt="GAME BOLT cartridges: the NFC tag applied, the side with the logo and the cartridges with the game labels">
 </p>
 
-[↑ Torna all'indice](#indice-del-tutorial)
+[↑ Back to the table of contents](#table-of-contents)
