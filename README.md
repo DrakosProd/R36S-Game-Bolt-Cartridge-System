@@ -4,9 +4,11 @@
   <img src="assets/splash.gif" width="520" alt="Animazione GAME BOLT Cartridge System">
 </p>
 
-<p align="center">
-  <video src="https://github.com/user-attachments/assets/06e29b12-c57f-4f8c-ae15-210f3e2ca5ad" width="360" controls></video>
-</p>
+<div align="center">
+  <video src="https://github.com/user-attachments/assets/06e29b12-c57f-4f8c-ae15-210f3e2ca5ad" width="360" controls>
+    Il tuo browser non supporta il tag video.
+  </video>
+</div>
 
 <p align="center">
   <img src="images/boot.gif" height="300" alt="Animazione di avvio: la cartuccia viene inserita e compare il logo GAME BOLT">
