@@ -4,6 +4,8 @@
   <img src="assets/splash.gif" width="520" alt="Animazione GAME BOLT Cartridge System">
 </p>
 
+<!-- VIDEO: in modalità modifica su GitHub, trascina qui Game_Bolt_Cartridge_System.mp4 (resta una riga con il link user-attachments, tra due righe vuote) -->
+
 <p align="center">
   <img src="images/boot.gif" height="300" alt="Animazione di avvio: la cartuccia viene inserita e compare il logo GAME BOLT">
 </p>
@@ -209,7 +211,7 @@ Comparirà una schermata che conferma l'attivazione dei servizi e mostra l'indir
 
 ### Connessione via SSH
 
-- **Windows:** possiamo usare PuTTY [DOWNLOAD QUI](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html), inserendo l'indirizzo IP della console, con utente `ark`e password `ark`.
+- **Windows:** possiamo usare PuTTY [DOWNLOAD QUI](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html), inserendo l'indirizzo IP della console, con utente `ark` e password `ark`.
 - **Linux:** colleghiamoci da terminale con il comando seguente, sostituendo `IP-DELLA-CONSOLE` con l'indirizzo mostrato sulla console.
 
 ```bash
