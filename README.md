@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <video src="https://github.com/user-attachments/assets/06e29b12-c57f-4f8c-ae15-210f3e2ca5ad" width="300" controls></video>
+  <video src="https://github.com/user-attachments/assets/06e29b12-c57f-4f8c-ae15-210f3e2ca5ad" width="360" controls></video>
 </p>
 
 <p align="center">
