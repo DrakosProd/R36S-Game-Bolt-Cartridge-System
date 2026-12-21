@@ -67,6 +67,7 @@ Click an entry to jump straight to the step you are interested in.
 3. [Installing Zaparoo Core](#3-installing-zaparoo-core)
 4. [3D printing and assembly](#4-3d-printing-and-assembly)
 5. [NFC tags and cartridges](#5-nfc-tags-and-cartridges)
+6. [Customization](#6-customization)
 
 ---
 
@@ -451,6 +452,43 @@ Unplug the Wi-Fi adapter, plug the NFC reader back in and insert the cartridge: 
 
 <p align="center">
   <img src="images/32.jpg" width="800" alt="GAME BOLT cartridges: the NFC tag applied, the side with the logo and the cartridges with the game labels">
+</p>
+
+[↑ Back to the table of contents](#table-of-contents)
+
+---
+
+## 6. Customization
+
+Optional: replace the default dArkOSRE boot image with the GAME BOLT logo and add an animation shown while a game is loading. Both files are in the [`assets`](assets) folder of this project.
+
+### Custom boot logo
+
+This is the image shown when the console is turned on.
+
+1. Turn off the console and put the SD card into your computer.
+2. Replace the `logo.bmp` file on the SD card with the [`logo.bmp`](assets/logo.bmp) file from the `assets` folder of this project.
+
+> [!TIP]
+> Before replacing it, make a copy of the original `logo.bmp`, so you can restore it if you want to.
+
+<p align="center">
+  <img src="images/33.jpg" width="480" alt="GAME BOLT boot logo">
+</p>
+
+### Custom game loading animation
+
+This animation is shown while a game is starting.
+
+1. Copy the [`loading.gif`](assets/loading.gif) file from the `assets` folder of this project into the `launchimages` folder of the ROMS partition.
+2. Put the SD card back into the console and turn it on.
+3. Press **START → UI SETTINGS**.
+4. Set **GAME LOADING IMAGE MODE** to **GIF**.
+5. Set **GAME LOADING IMAGE DELAY (SECS)** to **5** seconds.
+6. Exit and save.
+
+<p align="center">
+  <img src="assets/loading.gif" width="300" alt="GAME BOLT game loading animation">
 </p>
 
 [↑ Back to the table of contents](#table-of-contents)
