@@ -67,6 +67,7 @@ Clicca su una voce per saltare direttamente al passo che ti interessa.
 3. [Installazione di Zaparoo Core](#3-installazione-di-zaparoo-core)
 4. [Stampa 3D e assemblaggio](#4-stampa-3d-e-assemblaggio)
 5. [Tag NFC e cartucce](#5-tag-nfc-e-cartucce)
+6. [Personalizzazione](#6-personalizzazione)
 
 ---
 
@@ -450,6 +451,43 @@ Scollega l'adattatore Wi-Fi, ricollega il lettore NFC e inserisci la cartuccia: 
 
 <p align="center">
   <img src="images/32.jpg" width="800" alt="Cartucce GAME BOLT: il tag NFC applicato, il lato con il logo e le cartucce con le etichette dei giochi">
+</p>
+
+[↑ Torna all'indice](#indice-del-tutorial)
+
+---
+
+## 6. Personalizzazione
+
+Passaggio facoltativo: sostituisci l'immagine di avvio predefinita di dArkOSRE con il logo GAME BOLT e aggiungi un'animazione che compare durante il caricamento del gioco. Entrambi i file si trovano nella cartella [`assets`](assets) di questo progetto.
+
+### Logo di avvio personalizzato
+
+È l'immagine che compare quando si accende la console.
+
+1. Spegni la console e inserisci la scheda SD nel computer.
+2. Sostituisci il file `logo.bmp` presente sulla scheda SD con il file [`logo.bmp`](assets/logo.bmp) contenuto nella cartella `assets` di questo progetto.
+
+> [!TIP]
+> Prima di sostituirlo, fai una copia del `logo.bmp` originale, così potrai ripristinarlo quando vuoi.
+
+<p align="center">
+  <img src="images/33.jpg" width="480" alt="Logo di avvio GAME BOLT">
+</p>
+
+### Animazione di caricamento del gioco
+
+È l'animazione che compare durante l'avvio del gioco.
+
+1. Copia il file [`loading.gif`](assets/loading.gif), contenuto nella cartella `assets` di questo progetto, nella cartella `launchimages` della partizione ROMS.
+2. Reinserisci la scheda SD nella console e accendila.
+3. Premi **START → UI SETTINGS**.
+4. Imposta **GAME LOADING IMAGE MODE** su **GIF**.
+5. Imposta **GAME LOADING IMAGE DELAY (SECS)** su **5** secondi.
+6. Esci e salva.
+
+<p align="center">
+  <img src="assets/loading.gif" width="300" alt="Animazione di caricamento del gioco GAME BOLT">
 </p>
 
 [↑ Torna all'indice](#indice-del-tutorial)
